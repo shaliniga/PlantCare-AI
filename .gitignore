@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime data: SQLite database and uploaded images
+backend/instance/*
+!backend/instance/.gitkeep
+
+# PlantVillage images: downloaded separately, too large for git
+ml/dataset/*
+!ml/dataset/.gitkeep
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Frontend packages and build output: recreate with npm install, npm run build
+frontend/node_modules/
+frontend/dist/
+
+# Temporary training backup
+ml/models/backup/

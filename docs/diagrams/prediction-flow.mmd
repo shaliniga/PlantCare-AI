@@ -1,0 +1,11 @@
+flowchart TD
+    A(["User presses Detect disease"]) --> B{"Valid JPG or PNG,<br/>up to 5 MB?"}
+    B -- No --> X1["Show an error message"]
+    B -- Yes --> C["Resize to 224 × 224 RGB"]
+    C --> D["Run MobileNetV2 once"]
+    D --> E{"Leaf check:<br/>supported leaf?"}
+    E -- No --> X2["No supported leaf found"]
+    E -- Yes --> F{"Confidence at<br/>least 70%?"}
+    F -- No --> X3["No reliable result"]
+    F -- Yes --> G["Save photo and record"]
+    G --> H(["Show disease, confidence<br/>and recommendations"])

@@ -1,0 +1,19 @@
+flowchart TD
+    B["Browser<br/>React, JavaScript, CSS, Chart.js"]
+    subgraph F["Flask application"]
+        R["Routes<br/>read requests, return JSON"]
+        I["image_service<br/>check and save images"]
+        P["prediction_service<br/>leaf check and disease model"]
+        D["disease_service<br/>disease information"]
+        DB["database.py<br/>SQL queries"]
+    end
+    B <-- "REST API (JSON)" --> R
+    R --> I
+    R --> P
+    R --> D
+    R --> DB
+    I --> U[("uploads folder")]
+    P --> M["ml/models<br/>disease model, class labels, leaf check"]
+    D --> J["diseases.json"]
+    DB --> Q[("SQLite database")]
+    T["Training scripts<br/>run separately"] -. create .-> M

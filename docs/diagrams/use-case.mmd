@@ -1,0 +1,28 @@
+flowchart LR
+    A["👤<br/>User"]
+    subgraph S["PlantCare AI"]
+        direction TB
+        U1(["Upload a leaf photo"])
+        U2(["Take a photo with the camera"])
+        U3(["Detect disease"])
+        U4(["View disease information"])
+        U5(["Search and filter history"])
+        U6(["Delete a record or clear history"])
+        U7(["View dashboard"])
+        U8(["Browse disease library"])
+        V(["Check image"])
+        L(["Check for a supported leaf"])
+        H(["Save to history"])
+    end
+    A --- U1
+    A --- U2
+    A --- U3
+    A --- U5
+    A --- U6
+    A --- U7
+    A --- U8
+    U3 -. "«include»" .-> V
+    U3 -. "«include»" .-> L
+    H -. "«extend»<br/>reliable result" .-> U3
+    U4 -. "«extend»<br/>reliable result" .-> U3
+    U8 -. "«include»" .-> U4

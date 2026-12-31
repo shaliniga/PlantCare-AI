@@ -1,0 +1,407 @@
+[
+  {
+    "id": "tomato-healthy",
+    "class_name": "Tomato___healthy",
+    "plant": "Tomato",
+    "name": "Healthy",
+    "is_healthy": true,
+    "description": "The leaf looks like the healthy tomato leaves the model was trained on. The model checks only for the diseases in this library, so it cannot rule out pests, missing nutrients or other diseases.",
+    "symptoms": [
+      "Even green colour.",
+      "No spots, mold or dying patches."
+    ],
+    "causes": [],
+    "treatment": [
+      "No treatment is needed.",
+      "Keep checking the plant regularly. Diseases are easier to manage when they are found early."
+    ],
+    "prevention": [
+      "Do not plant tomatoes, potatoes, peppers or eggplants where any of them grew in the past 3 to 4 years.",
+      "Water at the base of the plant, in the morning, so the leaves stay dry.",
+      "Cover the soil with mulch and leave space between plants so that air can move.",
+      "Do not buy young plants that have spots on their leaves.",
+      "Do not work among the plants while the leaves are wet."
+    ],
+    "references": [
+      {
+        "title": "University of Minnesota Extension: Growing Tomatoes",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes"
+      },
+      {
+        "title": "University of Minnesota Extension: Managing Plant Diseases in the Home Garden",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/managing-plant-diseases-in-the-home-garden"
+      }
+    ]
+  },
+  {
+    "id": "tomato-early-blight",
+    "class_name": "Tomato___Early_blight",
+    "plant": "Tomato",
+    "name": "Early Blight",
+    "is_healthy": false,
+    "description": "A very common fungal disease of tomato. It usually starts on the oldest, lowest leaves and moves upwards. Losing many leaves reduces the harvest and exposes the fruit to sunscald.",
+    "symptoms": [
+      "Small brown spots on older leaves that grow quickly.",
+      "Dark rings inside the spots, like a target.",
+      "A yellow border around many spots.",
+      "Dark, sunken spots on stems and fruit in some cases."
+    ],
+    "causes": [
+      "Alternaria fungi, which survive in soil, on old plant remains and on seed.",
+      "Rain that splashes soil onto the lower leaves, and wind that carries the spores.",
+      "Warm weather with rain or heavy dew."
+    ],
+    "treatment": [
+      "Remove infected leaves, but never more than one third of the plant’s leaves.",
+      "Water at the base and improve air movement around the plant.",
+      "A fungicide can slow the spread if it is used early, when symptoms first appear. It does not heal damaged leaves."
+    ],
+    "prevention": [
+      "Do not plant tomatoes, potatoes, peppers or eggplants where any of them grew in the past 3 to 4 years.",
+      "Cover the soil with mulch to stop it splashing onto the leaves.",
+      "Leave space between plants and remove the lowest branches once fruit starts to form.",
+      "Remove all infected plant parts at the end of the season."
+    ],
+    "references": [
+      {
+        "title": "University of Maryland Extension: Early Blight of Tomatoes",
+        "url": "https://extension.umd.edu/resource/early-blight-tomatoes"
+      },
+      {
+        "title": "University of Connecticut: Early Blight of Tomato",
+        "url": "https://ipm.cahnr.uconn.edu/tomato-early-blight/"
+      },
+      {
+        "title": "University of Minnesota Extension: Managing Plant Diseases in the Home Garden",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/managing-plant-diseases-in-the-home-garden"
+      }
+    ]
+  },
+  {
+    "id": "tomato-late-blight",
+    "class_name": "Tomato___Late_blight",
+    "plant": "Tomato",
+    "name": "Late Blight",
+    "is_healthy": false,
+    "description": "A serious, fast-spreading disease of tomato and potato. In cool, wet weather it can destroy a plant within about two weeks and spread to nearby gardens and farms.",
+    "symptoms": [
+      "Large, dark, water-soaked blotches on the leaves, often with a pale green edge.",
+      "White, fuzzy growth under the leaves in moist weather.",
+      "Dark brown to black patches on the stems.",
+      "Firm, dark, greasy-looking spots on the fruit."
+    ],
+    "causes": [
+      "Phytophthora infestans, a water mold that behaves like a fungus.",
+      "Cool, wet weather.",
+      "Spores carried by wind and rain, or infected young plants and potatoes."
+    ],
+    "treatment": [
+      "There is no cure once symptoms appear. Act quickly to protect other plants.",
+      "Pull out infected plants, seal them in a plastic bag and put them in the household waste. Do not compost them.",
+      "A protective fungicide can help only if it is applied before a plant is infected.",
+      "Tell neighbours who grow tomatoes or potatoes, and ask a local agricultural expert to confirm the disease."
+    ],
+    "prevention": [
+      "Choose varieties with late blight resistance.",
+      "Check young plants for spots before buying them.",
+      "Water at the base of the plant, in the morning, so the leaves stay dry.",
+      "Leave space between plants so that the leaves dry quickly.",
+      "Remove related weeds, such as nightshade, and potato plants that come up by themselves."
+    ],
+    "references": [
+      {
+        "title": "University of Minnesota Extension: Late Blight of Tomato and Potato",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight"
+      },
+      {
+        "title": "Penn State Extension: Tomato-Potato Late Blight in the Home Garden",
+        "url": "https://extension.psu.edu/tomato-potato-late-blight-in-the-home-garden"
+      },
+      {
+        "title": "University of Maryland Extension: Late Blight of Tomato and Potato",
+        "url": "https://extension.umd.edu/resource/late-blight-tomato-and-potato"
+      }
+    ]
+  },
+  {
+    "id": "tomato-leaf-mold",
+    "class_name": "Tomato___Leaf_Mold",
+    "plant": "Tomato",
+    "name": "Leaf Mold",
+    "is_healthy": false,
+    "description": "A fungal disease of tomato that needs very humid air. It is mostly a problem in greenhouses and plastic tunnels and is less common in open gardens.",
+    "symptoms": [
+      "Pale green or yellow spots without a clear edge on the upper side of older leaves.",
+      "Olive-green to brown, velvety mold under those spots.",
+      "Leaves that turn brown and dry but often stay on the plant.",
+      "Black flowers that fall off, in severe cases."
+    ],
+    "causes": [
+      "The fungus Passalora fulva.",
+      "Humidity of about 85% or more.",
+      "Spores spread by air, water, tools and hands, and surviving in old plant remains."
+    ],
+    "treatment": [
+      "Lower the humidity: open vents, use fans and leave more space around the plants.",
+      "Stop wetting the leaves when watering.",
+      "Remove infected leaves.",
+      "Fungicides work best before infection, when the weather favours the disease."
+    ],
+    "prevention": [
+      "Use drip irrigation.",
+      "Support and prune plants so that air can move between them.",
+      "Try resistant varieties. No variety resists every form of this fungus.",
+      "Remove plant remains after harvest, and clean stakes, tools and greenhouse surfaces."
+    ],
+    "references": [
+      {
+        "title": "University of Minnesota Extension: Tomato Leaf Mold",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-leaf-mold"
+      },
+      {
+        "title": "University of Connecticut: Tomato Leaf Mold",
+        "url": "https://ipm.cahnr.uconn.edu/tomato-leaf-mold/"
+      },
+      {
+        "title": "University of Minnesota Extension: Managing Plant Diseases in the Home Garden",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/managing-plant-diseases-in-the-home-garden"
+      }
+    ]
+  },
+  {
+    "id": "tomato-bacterial-spot",
+    "class_name": "Tomato___Bacterial_spot",
+    "plant": "Tomato",
+    "name": "Bacterial Spot",
+    "is_healthy": false,
+    "description": "A bacterial disease that affects tomato and pepper leaves, stems and fruit. It spreads quickly in warm, wet weather. Because it is caused by bacteria, ordinary fungicides are not a cure.",
+    "symptoms": [
+      "Small, dark brown, round spots, often with a yellow border.",
+      "No target-like rings inside the spots, unlike early blight.",
+      "Small holes where the centre of a spot has fallen out.",
+      "Raised, rough, brown spots on the fruit."
+    ],
+    "causes": [
+      "Several species of Xanthomonas bacteria.",
+      "Infected seed or young plants, which may look healthy at first.",
+      "Warm, humid weather, and bacteria spread by splashing water, tools and hands."
+    ],
+    "treatment": [
+      "Infected plants cannot be cured. The aim is to slow the spread.",
+      "Remove badly infected plants and do not touch plants while they are wet.",
+      "Copper sprays give only partial protection, must be used before infection, and fail where the bacteria have become resistant."
+    ],
+    "prevention": [
+      "Buy disease-free seed and young plants without spots.",
+      "Do not plant tomatoes, potatoes, peppers or eggplants where any of them grew in the past 3 to 4 years.",
+      "Use drip irrigation or water at the base of the plant.",
+      "Clean tools between plants.",
+      "Remove or bury plant remains after harvest."
+    ],
+    "references": [
+      {
+        "title": "University of Minnesota Extension: Bacterial Spot of Tomato and Pepper",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/bacterial-spot-of-tomato-and-pepper"
+      },
+      {
+        "title": "University of California IPM: Tomato Bacterial Spot",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/bacterial-spot/"
+      }
+    ]
+  },
+  {
+    "id": "potato-healthy",
+    "class_name": "Potato___healthy",
+    "plant": "Potato",
+    "name": "Healthy",
+    "is_healthy": true,
+    "description": "The leaf looks like the healthy potato leaves the model was trained on. The model checks only for the diseases in this library, so it cannot rule out pests, missing nutrients or other diseases.",
+    "symptoms": [
+      "Even green colour.",
+      "No spots, mold or dying patches."
+    ],
+    "causes": [],
+    "treatment": [
+      "No treatment is needed.",
+      "Keep checking the plant regularly. Diseases are easier to manage when they are found early."
+    ],
+    "prevention": [
+      "Do not plant tomatoes, potatoes, peppers or eggplants where any of them grew in the past 3 to 4 years.",
+      "Water at the base of the plant, in the morning, so the leaves stay dry.",
+      "Plant certified, disease-free seed potatoes, not potatoes from a grocery store.",
+      "Pile soil up around the stems as they grow, to keep the tubers covered.",
+      "Do not work among the plants while the leaves are wet."
+    ],
+    "references": [
+      {
+        "title": "University of Minnesota Extension: Growing Potatoes",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-potatoes"
+      },
+      {
+        "title": "University of Minnesota Extension: Managing Plant Diseases in the Home Garden",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/managing-plant-diseases-in-the-home-garden"
+      }
+    ]
+  },
+  {
+    "id": "potato-early-blight",
+    "class_name": "Potato___Early_blight",
+    "plant": "Potato",
+    "name": "Early Blight",
+    "is_healthy": false,
+    "description": "A common fungal disease of potato leaves, stems and tubers. It mainly attacks older or stressed plants and can reduce the size and number of tubers.",
+    "symptoms": [
+      "Small, dark brown spots, first on the oldest, lowest leaves.",
+      "Dark rings inside larger spots, like a target.",
+      "Leaves that turn yellow and fall when badly infected.",
+      "Dark, sunken spots on tubers, with dry, corky tissue underneath."
+    ],
+    "causes": [
+      "The fungus Alternaria solani, which survives in plant remains, soil and tubers.",
+      "Wet and dry periods that follow each other, which help the spores form and spread.",
+      "Plants weakened by age, lack of nutrients or other pests."
+    ],
+    "treatment": [
+      "Keep the plants growing well with suitable watering and fertilizer.",
+      "A fungicide is worthwhile only if the disease starts early enough to reduce the harvest. It should be used as soon as symptoms appear.",
+      "Handle tubers gently at harvest, because the fungus can enter through damaged skin."
+    ],
+    "prevention": [
+      "Change the place where potatoes grow each year, avoiding soil where potatoes or tomatoes grew recently.",
+      "Choose later-maturing varieties, which are less affected.",
+      "Avoid keeping the leaves wet for long periods.",
+      "Remove plant remains and potato plants that come up by themselves."
+    ],
+    "references": [
+      {
+        "title": "North Dakota State University: Early Blight in Potato",
+        "url": "https://www.ndsu.edu/agriculture/extension/publications/early-blight-potato"
+      },
+      {
+        "title": "University of California IPM: Potato Early Blight",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/early-blight/"
+      }
+    ]
+  },
+  {
+    "id": "potato-late-blight",
+    "class_name": "Potato___Late_blight",
+    "plant": "Potato",
+    "name": "Late Blight",
+    "is_healthy": false,
+    "description": "The disease behind the Irish potato famine of the 1840s. In cool, wet weather it spreads very quickly and can destroy a whole crop, including the tubers.",
+    "symptoms": [
+      "Large, dark brown blotches on the leaves, often with a green-grey edge.",
+      "White, fuzzy growth under the leaves in moist weather.",
+      "Dark brown to black patches on the stems.",
+      "Discoloured tubers that later rot."
+    ],
+    "causes": [
+      "Phytophthora infestans, a water mold that behaves like a fungus.",
+      "Cool, wet weather.",
+      "Infected seed potatoes, tubers left in the ground, and spores carried by wind and rain."
+    ],
+    "treatment": [
+      "There is no cure once symptoms appear. Act quickly to protect other plants.",
+      "Pull out infected plants, seal them in a plastic bag and put them in the household waste. Do not compost them.",
+      "Do not store tubers from infected plants.",
+      "A protective fungicide can help only if it is applied before a plant is infected.",
+      "Ask a local agricultural expert to confirm the disease, and warn nearby growers."
+    ],
+    "prevention": [
+      "Plant certified, disease-free seed potatoes.",
+      "Choose varieties with late blight resistance.",
+      "Keep growing tubers covered with soil.",
+      "Keep the leaves dry and do not crowd the plants.",
+      "Dig up all potatoes at the end of the season, including small pieces."
+    ],
+    "references": [
+      {
+        "title": "University of Minnesota Extension: Late Blight of Tomato and Potato",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight"
+      },
+      {
+        "title": "Penn State Extension: Tomato-Potato Late Blight in the Home Garden",
+        "url": "https://extension.psu.edu/tomato-potato-late-blight-in-the-home-garden"
+      },
+      {
+        "title": "University of Maryland Extension: Late Blight of Tomato and Potato",
+        "url": "https://extension.umd.edu/resource/late-blight-tomato-and-potato"
+      }
+    ]
+  },
+  {
+    "id": "bell-pepper-healthy",
+    "class_name": "Pepper,_bell___healthy",
+    "plant": "Bell Pepper",
+    "name": "Healthy",
+    "is_healthy": true,
+    "description": "The leaf looks like the healthy bell pepper leaves the model was trained on. The model checks only for the diseases in this library, so it cannot rule out pests, missing nutrients or other diseases.",
+    "symptoms": [
+      "Even green colour.",
+      "No spots, mold or dying patches."
+    ],
+    "causes": [],
+    "treatment": [
+      "No treatment is needed.",
+      "Keep checking the plant regularly. Diseases are easier to manage when they are found early."
+    ],
+    "prevention": [
+      "Do not plant tomatoes, potatoes, peppers or eggplants where any of them grew in the past 3 to 4 years.",
+      "Water at the base of the plant, in the morning, so the leaves stay dry.",
+      "Cover the soil with mulch and leave space between plants so that air can move.",
+      "Do not buy young plants that have spots on their leaves.",
+      "Do not work among the plants while the leaves are wet."
+    ],
+    "references": [
+      {
+        "title": "University of Minnesota Extension: Growing Peppers",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers"
+      },
+      {
+        "title": "University of Minnesota Extension: Managing Plant Diseases in the Home Garden",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/managing-plant-diseases-in-the-home-garden"
+      }
+    ]
+  },
+  {
+    "id": "bell-pepper-bacterial-spot",
+    "class_name": "Pepper,_bell___Bacterial_spot",
+    "plant": "Bell Pepper",
+    "name": "Bacterial Spot",
+    "is_healthy": false,
+    "description": "A bacterial disease that marks pepper leaves, stems and fruit. It spreads in warm, wet weather. Because it is caused by bacteria, ordinary fungicides are not a cure.",
+    "symptoms": [
+      "Small spots, often first seen under the leaves, that look wet and then turn brown.",
+      "Raised, rough areas on the stems.",
+      "Brown, raised, wart-like spots on the fruit."
+    ],
+    "causes": [
+      "Several species of Xanthomonas bacteria.",
+      "Infected seed or young plants, which may look healthy at first.",
+      "Warm, humid weather, and bacteria spread by splashing water, tools and hands."
+    ],
+    "treatment": [
+      "Infected plants cannot be cured. The aim is to slow the spread.",
+      "Remove badly infected plants and do not touch plants while they are wet.",
+      "Copper sprays give limited protection and fail where the bacteria have become resistant."
+    ],
+    "prevention": [
+      "Choose resistant varieties. Many are available for bell pepper.",
+      "Buy disease-free seed and young plants without spots.",
+      "Do not grow peppers or tomatoes in the same place the following year.",
+      "Use drip irrigation instead of watering from above.",
+      "Remove or bury plant remains after harvest."
+    ],
+    "references": [
+      {
+        "title": "University of Minnesota Extension: Bacterial Spot of Tomato and Pepper",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/bacterial-spot-of-tomato-and-pepper"
+      },
+      {
+        "title": "University of California IPM: Pepper Bacterial Spot",
+        "url": "https://ipm.ucanr.edu/agriculture/peppers/bacterial-spot/"
+      }
+    ]
+  }
+]

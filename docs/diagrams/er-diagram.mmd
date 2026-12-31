@@ -1,0 +1,30 @@
+erDiagram
+    direction LR
+    DISEASE_INFO ||--o{ DETECTION : "is found in"
+    DETECTION ||--|| LEAF_PHOTO : "has"
+    DETECTION {
+        INTEGER id PK
+        TEXT image_filename "links to the photo"
+        TEXT class_name "links to disease info"
+        TEXT plant_name
+        TEXT disease_name
+        INTEGER is_healthy "0 or 1"
+        REAL confidence "0 to 1"
+        TEXT created_at "UTC"
+    }
+    DISEASE_INFO {
+        TEXT class_name "in diseases.json"
+        TEXT id
+        TEXT plant
+        TEXT name
+        BOOLEAN is_healthy
+        TEXT description
+        LIST symptoms
+        LIST causes
+        LIST treatment
+        LIST prevention
+        LIST references
+    }
+    LEAF_PHOTO {
+        FILE filename "in the uploads folder"
+    }

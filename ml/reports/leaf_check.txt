@@ -1,0 +1,8 @@
+Leaf check on unseen test photos
+
+                                   Photos   Should  Correct
+Supported leaves (PlantVillage)      1843   accept    98.9%
+Supported leaves (garden photos)       75   accept    93.3%
+Objects and animals                   918   reject    99.6%
+Everyday photos                       300   reject    99.3%
+Leaves of other plants                200   reject    77.5%

@@ -1,0 +1,30 @@
+flowchart TD
+    U["User"]
+    P1(("1<br/>Check image"))
+    P2(("2<br/>Leaf check and<br/>disease prediction"))
+    P3(("3<br/>Save detection"))
+    P4(("4<br/>Manage history"))
+    P5(("5<br/>Calculate<br/>statistics"))
+    P6(("6<br/>Show disease<br/>information"))
+    D1[("D1 Model files")]
+    D2[("D2 Disease information")]
+    D3[("D3 Detections")]
+    D4[("D4 Leaf photos")]
+    U -- "Leaf photo" --> P1
+    P1 -- "Error message" --> U
+    P1 -- "Valid image" --> P2
+    D1 -- "Model, labels, leaf check" --> P2
+    D2 -- "Matching entry" --> P2
+    P2 -- "Result" --> U
+    P2 -- "Reliable result" --> P3
+    P3 -- "Record" --> D3
+    P3 -- "Photo" --> D4
+    U -- "Search, filter, delete" --> P4
+    P4 -- "Records" --> U
+    D3 <-- "Read, delete" --> P4
+    D4 <-- "Read, delete" --> P4
+    D3 -- "Records" --> P5
+    P5 -- "Counts and charts" --> U
+    U -- "Plant, search text" --> P6
+    D2 -- "Entries" --> P6
+    P6 -- "Symptoms, causes, treatment, prevention" --> U
